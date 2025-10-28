@@ -1,0 +1,15 @@
+{
+  "name": "pubchem-nfpa-workspace",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "appPort": [],
+  "extensions": [
+    "ms-vscode.vscode-typescript-tslint-plugin",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ],
+  "settings": {
+    "typescript.tsdk": "node_modules/typescript/lib"
+  },
+  "postCreateCommand": "npm install"
+}

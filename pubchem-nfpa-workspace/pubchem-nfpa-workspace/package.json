@@ -1,0 +1,23 @@
+{
+  "name": "pubchem-nfpa-workspace",
+  "version": "1.0.0",
+  "description": "A workspace for retrieving NFPA numbers from the PubChem API based on a list of chemical names.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "csv-parser": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "ts-node": "^10.4.0",
+    "jest": "^27.0.6",
+    "@types/jest": "^27.0.2",
+    "@types/node": "^16.11.7"
+  },
+  "author": "",
+  "license": "ISC"
+}
